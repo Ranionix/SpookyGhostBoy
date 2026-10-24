@@ -41,7 +41,1387 @@ materials/extract_format=0
 materials/extract_path=""
 _subresources={
 "nodes": {
+"PATH:AL/Al": {
+"generate/physics": true
+},
+"PATH:AL/Al_001": {
+"generate/physics": true
+},
+"PATH:AL/Al_002": {
+"generate/physics": true
+},
+"PATH:AL/Al_003": {
+"generate/physics": true
+},
+"PATH:AL/Al_004": {
+"generate/physics": true
+},
+"PATH:AL/Al_005": {
+"generate/physics": true
+},
+"PATH:AL/Al_006": {
+"generate/physics": true
+},
+"PATH:AL/Al_007": {
+"generate/physics": true
+},
+"PATH:AL/Al_008": {
+"generate/physics": true
+},
+"PATH:AL/Al_009": {
+"generate/physics": true
+},
+"PATH:AL/Al_010": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada_001": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada_002": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada_003": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada_004": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada_005": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada_006": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada_007": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada_008": {
+"generate/physics": true
+},
+"PATH:Almohadas/Almohada_009": {
+"generate/physics": true
+},
+"PATH:Ban/Bolante": {
+"generate/physics": true
+},
+"PATH:Ban/Guantera": {
+"generate/physics": true
+},
+"PATH:Ban/Pedal": {
+"generate/physics": true
+},
+"PATH:Ban/Pedal_001": {
+"generate/physics": true
+},
+"PATH:Ban/Puerta_Fron": {
+"generate/physics": true
+},
+"PATH:Ban/Puerta_Fron_001": {
+"generate/physics": true
+},
+"PATH:Ban/Puerta_Late": {
+"generate/physics": true
+},
+"PATH:Ban/Puerta_Tra": {
+"generate/physics": true
+},
+"PATH:Ban/Puerta_Tra_001": {
+"import/skip_import": true
+},
+"PATH:Ban/Rueda": {
+"generate/physics": true
+},
+"PATH:Ban/Rueda_001": {
+"generate/physics": true
+},
+"PATH:Ban/Rueda_002": {
+"generate/physics": true
+},
+"PATH:Ban/Rueda_003": {
+"generate/physics": true
+},
+"PATH:Barriles/Barril": {
+"generate/physics": true
+},
+"PATH:Barriles/Barril_001": {
+"generate/physics": true
+},
+"PATH:Barriles/Barril_002": {
+"generate/physics": true
+},
+"PATH:Barriles/Barril_003": {
+"generate/physics": true
+},
+"PATH:Barriles/Barril_004": {
+"generate/physics": true
+},
+"PATH:Barriles/Barril_005": {
+"generate/physics": true
+},
+"PATH:Base/B": {
+"generate/physics": true
+},
+"PATH:Base/Cable": {
+"generate/physics": true
+},
+"PATH:Base/Cable_001": {
+"generate/physics": true
+},
+"PATH:Base/Cables": {
+"generate/physics": true
+},
+"PATH:Base/Cables_002": {
+"generate/physics": true
+},
+"PATH:Base/Conector": {
+"generate/physics": true
+},
+"PATH:Base/Conector_001": {
+"generate/physics": true
+},
+"PATH:Base/Generador": {
+"generate/physics": true
+},
+"PATH:Base/Luz": {
+"generate/physics": true
+},
+"PATH:Base/Mesa_016": {
+"generate/physics": true
+},
+"PATH:Base/Monitor": {
+"generate/physics": true
+},
+"PATH:Base/Monitor_001": {
+"generate/physics": true
+},
+"PATH:Base/Monitor_002": {
+"generate/physics": true
+},
+"PATH:Base/Monitor_003": {
+"generate/physics": true
+},
+"PATH:Base/Monitor_004": {
+"generate/physics": true
+},
+"PATH:Base/Monitor_005": {
+"generate/physics": true
+},
+"PATH:Base/Monitor_006": {
+"generate/physics": true
+},
+"PATH:Base/Pizarra": {
+"generate/physics": true
+},
+"PATH:Base/R_003": {
+"generate/physics": true
+},
+"PATH:Base/R_004": {
+"generate/physics": true
+},
+"PATH:Base/R_005": {
+"generate/physics": true
+},
+"PATH:Base/Radio": {
+"generate/physics": true
+},
+"PATH:Base/T": {
+"generate/physics": true
+},
+"PATH:Base/Teclado": {
+"generate/physics": true
+},
+"PATH:Baño/Bañera": {
+"generate/physics": true
+},
+"PATH:Baño/Bañera_001": {
+"generate/physics": true
+},
+"PATH:Baño/Bote_Basura": {
+"generate/physics": true
+},
+"PATH:Baño/Bote_basura": {
+"generate/physics": true
+},
+"PATH:Baño/Cortina": {
+"generate/physics": true
+},
+"PATH:Baño/Cortina_001": {
+"generate/physics": true
+},
+"PATH:Baño/Cortina_002": {
+"generate/physics": true
+},
+"PATH:Baño/Cortina_003": {
+"generate/physics": true
+},
+"PATH:Baño/Cortina_004": {
+"generate/physics": true
+},
+"PATH:Baño/Cortina_005": {
+"generate/physics": true
+},
+"PATH:Baño/Cortinas": {
+"generate/physics": true
+},
+"PATH:Baño/Cortinas_001": {
+"generate/physics": true
+},
+"PATH:Baño/Espejo": {
+"generate/physics": true
+},
+"PATH:Baño/Espejo ": {
+"generate/physics": true
+},
+"PATH:Baño/Por": {
+"generate/physics": true
+},
+"PATH:Baño/Por_001": {
+"generate/physics": true
+},
+"PATH:Baño/Por_002": {
+"generate/physics": true
+},
+"PATH:Baño/R": {
+"generate/physics": true
+},
+"PATH:Baño/R_001": {
+"generate/physics": true
+},
+"PATH:Baño/Tasa_Baño": {
+"generate/physics": true
+},
+"PATH:Baño/Tasa_baño": {
+"generate/physics": true
+},
+"PATH:Baño/p": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_001": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_002": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_003": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_004": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_005": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_006": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_007": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_008": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_009": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_010": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_011": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_012": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_013": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_014": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_015": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_016": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_017": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_018": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_019": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_020": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_021": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_022": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_023": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_024": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_025": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_026": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_027": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_028": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_029": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_030": {
+"generate/physics": true
+},
+"PATH:Cajas/Caja_031": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/P": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/P_001": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_001": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_002": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_003": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_004": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_005": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_006": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_007": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_008": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_009": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_010": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_011": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_012": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_013": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_014": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_015": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_016": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_017": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_018": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_019": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_020": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_021": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_022": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_023": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_024": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_025": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_026": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_027": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_028": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_029": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_030": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_031": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_032": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_033": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_034": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_035": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_036": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_037": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_038": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_039": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_040": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_041": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_042": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_043": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_044": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_045": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_046": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_047": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_048": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_049": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_050": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_051": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_052": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_053": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_054": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_055": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_056": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_057": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_058": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_059": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_060": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_061": {
+"generate/physics": true
+},
+"PATH:Cajones_Puertas/p_062": {
+"generate/physics": true
+},
+"PATH:Casa": {
+"generate/physics": true
+},
+"PATH:Casa/Anaquel": {
+"generate/physics": true
+},
+"PATH:Casa/Anaquel_001": {
+"generate/physics": true
+},
+"PATH:Casa/Barandal": {
+"generate/physics": true
+},
+"PATH:Casa/Barandal_003": {
+"generate/physics": true
+},
+"PATH:Casa/Bigas": {
+"generate/physics": true
+},
+"PATH:Casa/Cables_001": {
+"generate/physics": true
+},
+"PATH:Casa/Caja_fusiles": {
+"generate/physics": true
+},
+"PATH:Casa/Cama": {
+"generate/physics": true
+},
+"PATH:Casa/Cama_001": {
+"generate/physics": true
+},
+"PATH:Casa/Casa_001": {
+"generate/physics": true
+},
+"PATH:Casa/Casa_002": {
+"generate/physics": true
+},
+"PATH:Casa/Casa_003": {
+"generate/physics": true
+},
+"PATH:Casa/Cesta": {
+"generate/physics": true
+},
+"PATH:Casa/Cesta_001": {
+"generate/physics": true
+},
+"PATH:Casa/Closet": {
+"generate/physics": true
+},
+"PATH:Casa/Closet_001": {
+"generate/physics": true
+},
+"PATH:Casa/Closet_002": {
+"generate/physics": true
+},
+"PATH:Casa/Closet_003": {
+"generate/physics": true
+},
+"PATH:Casa/Cofre": {
+"generate/physics": true
+},
+"PATH:Casa/Cofre_001": {
+"generate/physics": true
+},
+"PATH:Casa/Colchon": {
+"generate/physics": true
+},
+"PATH:Casa/Colchon_001": {
+"generate/physics": true
+},
+"PATH:Casa/Columnas": {
+"generate/physics": true
+},
+"PATH:Casa/E": {
+"generate/physics": true
+},
+"PATH:Casa/E_001": {
+"generate/physics": true
+},
+"PATH:Casa/Escalera": {
+"generate/physics": true
+},
+"PATH:Casa/Escaleras_Pisina": {
+"generate/physics": true
+},
+"PATH:Casa/Estufa": {
+"generate/physics": true
+},
+"PATH:Casa/Fusil": {
+"generate/physics": true
+},
+"PATH:Casa/Lavabo": {
+"generate/physics": true
+},
+"PATH:Casa/Lavabo_001": {
+"generate/physics": true
+},
+"PATH:Casa/Lavadero": {
+"generate/physics": true
+},
+"PATH:Casa/Lavadora": {
+"generate/physics": true
+},
+"PATH:Casa/Lavadora_001": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_001": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_002": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_003": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_004": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_005": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_006": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_007": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_008": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_009": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_010": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_011": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_012": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_013": {
+"generate/physics": true
+},
+"PATH:Casa/Marco_P_014": {
+"generate/physics": true
+},
+"PATH:Casa/Palanca": {
+"generate/physics": true
+},
+"PATH:Casa/Pared_Baño": {
+"generate/physics": true
+},
+"PATH:Casa/Pared_Baño_001": {
+"generate/physics": true
+},
+"PATH:Casa/Pared_Cocina": {
+"generate/physics": true
+},
+"PATH:Casa/Patio": {
+"generate/physics": true
+},
+"PATH:Casa/Pisina": {
+"generate/physics": true
+},
+"PATH:Casa/Piso_005": {
+"generate/physics": true
+},
+"PATH:Casa/Piso_Baño_001": {
+"generate/physics": true
+},
+"PATH:Casa/Piso_Baño_002": {
+"generate/physics": true
+},
+"PATH:Casa/Piso_Cocina": {
+"generate/physics": true
+},
+"PATH:Casa/Piso_Sotano": {
+"generate/physics": true
+},
+"PATH:Casa/Piso_pisina ": {
+"generate/physics": true
+},
+"PATH:Casa/Puerta": {
+"generate/physics": true
+},
+"PATH:Casa/Puerta_R": {
+"generate/physics": true
+},
+"PATH:Casa/Puerta_R_001": {
+"generate/physics": true
+},
+"PATH:Casa/Refrigerador": {
+"generate/physics": true
+},
+"PATH:Casa/Tapa_004": {
+"generate/physics": true
+},
+"PATH:Casa/a": {
+"generate/physics": true
+},
+"PATH:Casa/m": {
+"generate/physics": true
+},
+"PATH:Casa_005": {
+"generate/physics": true
+},
 "PATH:Colision/Piso_001": {
+"generate/physics": true
+},
+"PATH:Cylinder": {
+"generate/physics": true
+},
+"PATH:Cylinder_001": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estante": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria_001": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria_002": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria_003": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria_004": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria_005": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria_006": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria_007": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria_008": {
+"generate/physics": true
+},
+"PATH:Estanterias/Estanteria_009": {
+"generate/physics": true
+},
+"PATH:Focos/Foco": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_001": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_002": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_003": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_004": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_005": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_006": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_007": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_008": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_009": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_010": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_011": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_012": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_013": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_014": {
+"generate/physics": true
+},
+"PATH:Focos/Foco_015": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara1": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara1_001": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_001": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_002": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_003": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_004": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_005": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_006": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_007": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_008": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_009": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara2_010": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara3": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara3_001": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara3_002": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara3_003": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara3_004": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara3_005": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara3_006": {
+"generate/physics": true
+},
+"PATH:Lamparas/Lampara3_007": {
+"generate/physics": true
+},
+"PATH:Lavanderia/Secadora": {
+"generate/physics": true
+},
+"PATH:Lavanderia/Secadora_001": {
+"generate/physics": true
+},
+"PATH:Lavanderia/Tabla": {
+"generate/physics": true
+},
+"PATH:Lavanderia/Tapa": {
+"generate/physics": true
+},
+"PATH:Lavanderia/Tapa_001": {
+"generate/physics": true
+},
+"PATH:Lavanderia/Tapa_002": {
+"generate/physics": true
+},
+"PATH:Lavanderia/Tapa_003": {
+"generate/physics": true
+},
+"PATH:Libreros/Librero": {
+"generate/physics": true
+},
+"PATH:Libreros/Librero_001": {
+"generate/physics": true
+},
+"PATH:Libreros/Librero_002": {
+"generate/physics": true
+},
+"PATH:Libreros/Librero_003": {
+"generate/physics": true
+},
+"PATH:Libreros/Librero_004": {
+"generate/physics": true
+},
+"PATH:Libreros/Librero_005": {
+"generate/physics": true
+},
+"PATH:Libreros/Librero_006": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_001": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_002": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_003": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_004": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_005": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_006": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_007": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_008": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_009": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_010": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_011": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_012": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_013": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_014": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_015": {
+"generate/physics": true
+},
+"PATH:Mesas/Mesa_Trabajo": {
+"generate/physics": true
+},
+"PATH:Otros/t": {
+"generate/physics": true
+},
+"PATH:Otros/t_001": {
+"generate/physics": true
+},
+"PATH:Otros/t_002": {
+"generate/physics": true
+},
+"PATH:Otros/t_003": {
+"generate/physics": true
+},
+"PATH:Otros/t_004": {
+"generate/physics": true
+},
+"PATH:Radio_001": {
+"generate/physics": true
+},
+"PATH:Reseptor_Señal": {
+"generate/physics": true
+},
+"PATH:Reseptor_Señal/Antena": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_001": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_002": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_003": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_004": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_005": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_006": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_007": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_008": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_009": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_010": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_011": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_012": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_013": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_014": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_015": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_016": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_017": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_018": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_019": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_020": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_021": {
+"generate/physics": true
+},
+"PATH:Sillas/Silla_022": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_001": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_002": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_003": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_004": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_005": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_006": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_007": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_008": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_009": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_010": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_011": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_012": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_013": {
+"generate/physics": true
+},
+"PATH:Sillones/Sillon_014": {
+"generate/physics": true
+},
+"PATH:Television /Tele": {
+"generate/physics": true
+},
+"PATH:Television /Tele_001": {
+"generate/physics": true
+},
+"PATH:Television /Tele_002": {
+"generate/physics": true
+},
+"PATH:Television /Tele_003": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_001": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_002": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_003": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_004": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_005": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_006": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_007": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_008": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_009": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_010": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_011": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_012": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_013": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_014": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_015": {
+"generate/physics": true
+},
+"PATH:Trash/Basura_016": {
+"generate/physics": true
+},
+"PATH:Tuberias/Tuberia": {
+"generate/physics": true
+},
+"PATH:Tuberias/Tuberia_001": {
+"generate/physics": true
+},
+"PATH:Tuberias/Tuberia_003": {
+"generate/physics": true
+},
+"PATH:Vecindario/Arbol": {
+"generate/physics": true
+},
+"PATH:Vecindario/Arboles": {
+"generate/physics": true
+},
+"PATH:Vecindario/Arboles_001": {
+"generate/physics": true
+},
+"PATH:Vecindario/Arboles_002": {
+"generate/physics": true
+},
+"PATH:Vecindario/Carretera": {
+"generate/physics": true
+},
+"PATH:Vecindario/Carretera_001": {
+"generate/physics": true
+},
+"PATH:Vecindario/Fondo": {
+"generate/physics": true
+},
+"PATH:Vecindario/Muro": {
+"generate/physics": true
+},
+"PATH:Vecindario/Muro_001": {
+"generate/physics": true
+},
+"PATH:Vecindario/Muro_002": {
+"generate/physics": true
+},
+"PATH:Vecindario/Plane_067": {
+"generate/physics": true
+},
+"PATH:Vecindario/Plane_069": {
+"generate/physics": true
+},
+"PATH:Vecindario/Poste_Luz": {
+"generate/physics": true
+},
+"PATH:Vecindario/R_002": {
+"generate/physics": true
+},
+"PATH:Vecindario/Telefono": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_001": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_002": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_003": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_004": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_005": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_006": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_007": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_008": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_009": {
+"generate/physics": true
+},
+"PATH:Ventanas/Marco_V_010": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_001": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_002": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_003": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_004": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_005": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_006": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_007": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_008": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_014": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_020": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_021": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_022": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_023": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_024": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_025": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_026": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_027": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_028": {
+"generate/physics": true
+},
+"PATH:Ventanas/Ventana_029": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador/v": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_001": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_001/v_001": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_002": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_002/v_002": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_003": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_003/v_003": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_004": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_004/v_004": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_006": {
+"generate/physics": true
+},
+"PATH:Ventiladores/Ventilador_006/v_006": {
 "generate/physics": true
 }
 }
