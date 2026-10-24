@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://155xx7s6y6ta"]
 
+[ext_resource type="PackedScene" uid="uid://8e21uk67wc5c" path="res://Assets/3D-models/Abandoned_House/Models/Abandoned_House.glb" id="1_bo1nx"]
 [ext_resource type="PackedScene" uid="uid://bs72ogkvdd7d6" path="res://Scenes/proto_controller.tscn" id="1_jjgbg"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_7u77a"]
@@ -16,151 +17,156 @@ glow_enabled = true
 
 [node name="Main" type="Node3D" unique_id=1146349223]
 
-[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1346350966]
-transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.5, 0.86602545, -0.50000006, 0.75000006, -0.43301263, -3.4909735, -0.02469492, 1.6411709)
+[node name="Abandoned_House" parent="." unique_id=293798020 instance=ExtResource("1_bo1nx")]
+
+[node name="ProtoController" parent="." unique_id=355852039 instance=ExtResource("1_jjgbg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -31.622694, 4.3984656, -88.74356)
+
+[node name="Pervious" type="Node" parent="." unique_id=1973938048]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Pervious" unique_id=1346350966]
+transform = Transform3D(-0.8660254, -0.43301275, 0.25, 0, 0.49999994, 0.86602545, -0.50000006, 0.75, -0.43301263, -3.4909735, -0.02469492, 1.6411709)
 shadow_enabled = true
 
-[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=222627451]
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Pervious" unique_id=222627451]
 environment = SubResource("Environment_bo1nx")
 
-[node name="Floor" type="CSGBox3D" parent="." unique_id=1977928522]
+[node name="Floor" type="CSGBox3D" parent="Pervious" unique_id=1977928522]
 transform = Transform3D(2.0451288, 0, 0, 0, 0.99999934, 0, 0, 0, 1.9532381, 0, 7.450581e-09, 0)
 use_collision = true
 size = Vector3(18.7, 0.2, 18.6)
 
-[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=1396561695]
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="Pervious" unique_id=1396561695]
 transform = Transform3D(1.5717356, 0, 0, 0, 1.5080421, 0, 0, 0, 1.524149, 0, 0.95918036, 0)
+visible = false
 use_collision = true
 
-[node name="Wall" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1744726927]
+[node name="Wall" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=1744726927]
 transform = Transform3D(2.1036153, 0, 0, 0, -9.135906e-08, 5.234111, 0, -2.0900517, -2.2879023e-07, 2.5043294, 2.509389, -11.108147)
 size = Vector3(6.7000003, 0.2, 1.2)
 
-[node name="Wall2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=2115158581]
+[node name="Wall2" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=2115158581]
 transform = Transform3D(-9.135907e-08, -2.1036148, -2.2879023e-07, 0, -9.195193e-08, 5.234111, -2.090052, 9.195193e-08, 1.000074e-14, 9.44626, 2.509389, -4.33374)
 size = Vector3(6.7000003, 0.2, 1.2)
 
-[node name="Wall3" type="CSGBox3D" parent="CSGCombiner3D" unique_id=675248596]
+[node name="Wall3" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=675248596]
 transform = Transform3D(-9.135907e-08, -2.1036148, -2.2879023e-07, 0, -9.195193e-08, 5.234111, -2.090052, 9.195193e-08, 1.000074e-14, -4.437601, 2.509389, -4.306024)
 size = Vector3(6.7000003, 0.2, 1.2)
 
-[node name="Wall4" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1839594504]
+[node name="Wall4" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=1839594504]
 transform = Transform3D(2.1036153, 0, 0, 0, -9.135906e-08, 2.8963804, 0, -2.0900517, -1.2660482e-07, 2.539355, 1.1968826, 2.477191)
 size = Vector3(6.733301, 0.2, 1.2)
 
-[node name="Wall8" type="CSGBox3D" parent="CSGCombiner3D" unique_id=357577228]
+[node name="Wall8" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=357577228]
 transform = Transform3D(2.1036153, 0, 0, 0, -9.1358686e-08, 3.7898264, 0, -2.0900517, -1.6565934e-07, 4.6379375, 0.4794618, 6.942535)
 size = Vector3(4.374, 0.2, 0.65173435)
 
-[node name="Wall9" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1633925094]
+[node name="Wall9" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=1633925094]
 transform = Transform3D(2.1036153, 0, 0, 0, -9.135895e-08, 2.8963766, 0, -2.0900517, -1.2660482e-07, 6.217437, 1.0889503, -7.7893567)
 size = Vector3(3.215085, 0.2, 1.1758119)
 
-[node name="Wall5" type="CSGBox3D" parent="CSGCombiner3D" unique_id=854110508]
+[node name="Wall5" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=854110508]
 transform = Transform3D(2.1036153, 0, 0, 0, -9.135906e-08, 5.234111, 0, -2.0900517, -2.2879023e-07, 2.539355, 2.509389, 2.477191)
 size = Vector3(6.733301, 0.2, 1.2)
 
-[node name="Wall6" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1713991923]
+[node name="Wall6" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=1713991923]
 transform = Transform3D(-9.1359055e-08, 2.1036148, 1.6565933e-07, 0, -9.195143e-08, 3.789821, 2.0900517, 9.195193e-08, 7.241201e-15, 0.22537799, 0.48663235, 4.7490067)
 size = Vector3(2.3, 0.2, 0.6691904)
 
-[node name="Wall10" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1052285094]
+[node name="Wall10" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=1052285094]
 transform = Transform3D(-9.135906e-08, 2.103615, 1.2660482e-07, 0, -9.195194e-08, 2.8963804, 2.0900517, 9.195194e-08, 5.534072e-15, 0.82863784, 0.9363443, -0.021494865)
 size = Vector3(2.474341, 0.2, 1.1525273)
 
-[node name="Wall11" type="CSGBox3D" parent="CSGCombiner3D" unique_id=995335982]
+[node name="Wall11" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=995335982]
 transform = Transform3D(-9.135906e-08, 2.103615, 1.2660482e-07, 0, -9.195194e-08, 2.8963804, 2.0900517, 9.195194e-08, 5.534072e-15, 3.0597198, 1.1144505, -9.438543)
 size = Vector3(1.6753174, 0.2, 1.1567392)
 
-[node name="Wall7" type="CSGBox3D" parent="CSGCombiner3D" unique_id=130837805]
+[node name="Wall7" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=130837805]
 transform = Transform3D(-9.1359055e-08, 2.1036148, 1.6565933e-07, 0, -9.1951165e-08, 3.7898085, 2.0900517, 9.195193e-08, 7.241201e-15, 9.060562, 0.49980474, 4.7490067)
 size = Vector3(2.3, 0.2, 0.66248167)
 
-[node name="Door-Subtract" type="CSGBox3D" parent="CSGCombiner3D" unique_id=646314446]
+[node name="Door-Subtract" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=646314446]
 transform = Transform3D(2.1036153, 0, 0, 0, 2.8963706, 0, 0, 0, 2.090052, 5.472311, 0.43980002, 2.5474672)
 operation = 2
 size = Vector3(0.7080078, 0.76971436, 0.40039063)
 
-[node name="Door-Subtract2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1149454672]
+[node name="Door-Subtract2" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=1149454672]
 transform = Transform3D(2.1036153, 0, 0, 0, 2.896371, 0, 0, 0, 2.090052, 5.2970524, 0.41284072, -7.760782)
 operation = 2
 size = Vector3(0.54138184, 0.75109863, 0.40039063)
 
-[node name="CSGCylinder3D" type="CSGCylinder3D" parent="CSGCombiner3D" unique_id=125719371]
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="Pervious/CSGCombiner3D" unique_id=125719371]
 transform = Transform3D(2.1036153, 0, 0, 0, 2.8963804, 0, 0, 0, 2.090052, 2.3991487, 2.3554354, -4.628985)
 radius = 0.23
 sides = 11
 
-[node name="Floor2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1853635055]
+[node name="Floor2" type="CSGBox3D" parent="Pervious/CSGCombiner3D" unique_id=1853635055]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1.4943693, 0, 1, 0, -4.371139e-08, 2.5241623, 2.98561, -4.17387)
 size = Vector3(13.554199, 0.31361198, 13.786133)
 
-[node name="Subtract" type="CSGBox3D" parent="CSGCombiner3D/Floor2" unique_id=64193312]
+[node name="Subtract" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Floor2" unique_id=64193312]
 transform = Transform3D(1, 0, -3.5527137e-15, 0, 0.99999976, 0, 0, 0, 0.9999998, -4.1500015, 0, 4.100393)
 operation = 2
 size = Vector3(5.1, 1, 5.471094)
 
-[node name="Stairs" type="CSGCombiner3D" parent="CSGCombiner3D" unique_id=895262027]
+[node name="Stairs" type="CSGCombiner3D" parent="Pervious/CSGCombiner3D" unique_id=895262027]
 
-[node name="Strairs" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=40321554]
+[node name="Strairs" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=40321554]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.9999964, 0, 0, 0, 1, -2.6885524, 0.1897142, -7.171563)
 size = Vector3(3.3416443, 0.6230469, 0.6142578)
 
-[node name="Strairs2" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=191122733]
+[node name="Strairs2" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=191122733]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.99999714, 0, 0, 0, 1, -2.6952207, 0.0847947, -6.8344035)
 size = Vector3(3.328308, 0.413208, 0.5800781)
 
-[node name="Strairs13" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=218769539]
+[node name="Strairs13" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=218769539]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.99998844, 0, 0, 0, 1, -2.6952207, -0.19483668, -8.684251)
 size = Vector3(3.328308, 0.413208, 4.8103027)
 
-[node name="Strairs14" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=1992838130]
+[node name="Strairs14" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=1992838130]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.99998635, 0, 0, 0, 1, -2.6952207, -0.49695516, -8.505723)
 size = Vector3(3.328308, 0.413208, 5.1673584)
 
-[node name="Strairs3" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=652305061]
+[node name="Strairs3" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=652305061]
 transform = Transform3D(0.9999998, 0, 0, 0, 0.99999905, 0, 0, 0, 1, -2.6815033, 0.29149032, -7.7987294)
 size = Vector3(3.3557434, 0.8265991, 1)
 
-[node name="Strairs4" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=2026717686]
+[node name="Strairs4" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=2026717686]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6724396, 0.40027022, -8.269116)
 size = Vector3(3.3738708, 1.0441589, 1)
 
-[node name="Strairs5" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=977629421]
+[node name="Strairs5" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=977629421]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6623764, 0.49870086, -8.787274)
 size = Vector3(3.3939972, 1.2410202, 1)
 
-[node name="Strairs6" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=2026843049]
+[node name="Strairs6" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=2026843049]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6598816, 0.58975196, -9.892376)
 size = Vector3(3.3989868, 1.4231224, 2.178711)
 
-[node name="Strairs7" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=1285465409]
+[node name="Strairs7" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=1285465409]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.19785452, 1.3991282, -9.892376)
 size = Vector3(2.1171875, 0.21430111, 2.178711)
 
-[node name="Strairs8" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=223208064]
+[node name="Strairs8" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=223208064]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.13198608, 1.5588117, -9.892376)
 size = Vector3(2.1171875, 0.31361198, 2.178711)
 
-[node name="Strairs9" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=945481384]
+[node name="Strairs9" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=945481384]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.50738436, 1.7486229, -9.892376)
 size = Vector3(2.1171875, 0.31361198, 2.178711)
 
-[node name="Strairs10" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=352468144]
+[node name="Strairs10" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=352468144]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.8770016, 1.9137874, -9.892376)
 size = Vector3(2.1171875, 0.31361198, 2.178711)
 
-[node name="Strairs11" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=331308221]
+[node name="Strairs11" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=331308221]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.2122746, 2.1145856, -9.892376)
 size = Vector3(2.1171875, 0.31361198, 2.178711)
 
-[node name="Strairs12" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=1604198258]
+[node name="Strairs12" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=1604198258]
 transform = Transform3D(-4.371139e-08, 0, -0.99999994, 0, 0.9999999, 0, 1, 0, -4.371139e-08, 1.5491775, 2.3099966, -9.892376)
 size = Vector3(2.1171875, 0.31361198, 2.178711)
 
-[node name="Strairs15" type="CSGBox3D" parent="CSGCombiner3D/Stairs" unique_id=1048675258]
+[node name="Strairs15" type="CSGBox3D" parent="Pervious/CSGCombiner3D/Stairs" unique_id=1048675258]
 transform = Transform3D(-4.371139e-08, 0, -0.9999999, 0, 0.9999997, 0, 1, 0, -4.371139e-08, 1.8861148, 2.6299386, -9.892376)
 size = Vector3(2.1171875, 0.31361198, 2.178711)
-
-[node name="ProtoController" parent="." unique_id=355852039 instance=ExtResource("1_jjgbg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.826795, 0.12153196, 0)
